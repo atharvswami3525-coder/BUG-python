@@ -1,184 +1,406 @@
-# 🐍 The Ultimate Python Course — Complete Notes, Code & Projects
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐍 My Python Learning Journey | CodeWithHarry</title>
+  <style>
+    /* Root Theme Color Variables */
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3fb950;
+      --blue: #58a6ff;
+      --yellow: #e3b341;
+      --purple: #bc8cff;
+    }
 
-A comprehensive, beginner-to-advanced Python programming repository following **CodeWithHarry's Complete Python Course** (`10h 53m`). Includes chapter-wise notes, practice sets, mini-projects, and AI mega-projects.
+    /* Global Box-Sizing and Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-📺 **Course Video:** [Python Tutorial For Beginners in Hindi | Complete Python Course](https://youtu.be/UrsmFxEIp5k)  
-💻 **Official Source Code:** [CodeWithHarry/The-Ultimate-Python-Course](https://github.com/CodeWithHarry/The-Ultimate-Python-Course)  
-📘 **Official PDF Handbook:** [The Ultimate Python Handbook.pdf](https://github.com/CodeWithHarry/The-Ultimate-Python-Course/blob/main/The%20Ultimate%20Python%20Handbook.pdf)
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
 
----
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
 
-## 📑 Table of Contents
+    /* Header Hero */
+    header {
+      background: linear-gradient(135deg, #161b22 0%, #1f2937 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
 
-- [Prerequisites & Setup](#-prerequisites--setup)
-- [Course Syllabus & Timestamps](#-course-syllabus--timestamps)
-- [Projects Overview](#-projects-overview)
-- [Folder Structure](#-folder-structure)
-- [How to Run](#-how-to-run)
+    header h1 {
+      font-size: 2.1rem;
+      margin-bottom: 0.5rem;
+    }
 
----
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin: 0 auto 1.25rem;
+    }
 
-## 🛠️ Prerequisites & Setup
+    .badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
 
-1. **Install Python (3.12+):** Download from [python.org](https://www.python.org/downloads/). *(Check **"Add Python to PATH"** during installation on Windows).*
-2. **Install VS Code:** Download from [code.visualstudio.com](https://code.visualstudio.com/) and install the official **Python** extension by Microsoft.
-3. **Clone this repository:**
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+    .pill {
+      background: #21262d;
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: var(--text);
+    }
 
-```markdown
-# 🐍 The Ultimate Python Course — Complete Notes, Code & Projects
+    /* Section Styling */
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
 
-A comprehensive, beginner-to-advanced Python programming repository following **CodeWithHarry's Complete Python Course** (`10h 53m`). Includes chapter-wise notes, practice sets, mini-projects, and AI mega-projects.
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
 
-📺 **Course Video:** [Python Tutorial For Beginners in Hindi | Complete Python Course](https://youtu.be/UrsmFxEIp5k)  
-💻 **Official Source Code:** [CodeWithHarry/The-Ultimate-Python-Course](https://github.com/CodeWithHarry/The-Ultimate-Python-Course)  
-📘 **Official PDF Handbook:** [The Ultimate Python Handbook.pdf](https://github.com/CodeWithHarry/The-Ultimate-Python-Course/blob/main/The%20Ultimate%20Python%20Handbook.pdf)
+    /* Progress Bar */
+    .progress-wrap {
+      background: #21262d;
+      border-radius: 999px;
+      height: 14px;
+      overflow: hidden;
+      margin: 0.75rem 0 0.4rem;
+      border: 1px solid var(--border);
+    }
 
----
+    .progress-fill {
+      background: linear-gradient(90deg, var(--blue), var(--accent));
+      width: 35%; /* Update this % as you progress! */
+      height: 100%;
+    }
 
-## 📑 Table of Contents
+    .progress-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
 
-- [Prerequisites & Setup](#-prerequisites--setup)
-- [Course Syllabus & Timestamps](#-course-syllabus--timestamps)
-- [Projects Overview](#-projects-overview)
-- [Folder Structure](#-folder-structure)
-- [How to Run](#-how-to-run)
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+      font-size: 0.93rem;
+    }
 
----
+    th, td {
+      text-align: left;
+      padding: 0.75rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
 
-## 🛠️ Prerequisites & Setup
+    th {
+      color: var(--blue);
+      font-weight: 600;
+      background: #1c2128;
+    }
 
-1. **Install Python (3.12+):** Download from [python.org](https://www.python.org/downloads/). *(Check **"Add Python to PATH"** during installation on Windows).*
-2. **Install VS Code:** Download from [code.visualstudio.com](https://code.visualstudio.com/) and install the official **Python** extension by Microsoft.
-3. **Clone this repository:**
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+    tr:hover {
+      background: rgba(88, 166, 255, 0.05);
+    }
 
-```
+    code {
+      background: #21262d;
+      color: var(--yellow);
+      padding: 0.15rem 0.4rem;
+      border-radius: 5px;
+      font-family: "Fira Code", Consolas, monospace;
+      font-size: 0.85rem;
+    }
 
----
+    .badge-done {
+      background: rgba(63, 185, 80, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(63, 185, 80, 0.4);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
 
-## ⏱️ Course Syllabus & Timestamps
+    .badge-pending {
+      background: rgba(227, 179, 65, 0.15);
+      color: var(--yellow);
+      border: 1px solid rgba(227, 179, 65, 0.4);
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
 
-| Timestamp | Module / Chapter | Core Topics Covered |
-| --- | --- | --- |
-| `00:00:00` | **Introduction** | Course roadmap & how to use AI tools effectively while learning |
-| `00:02:05` | **Chapter 0:** Setup | What is programming, Python installation, VS Code setup |
-| `00:09:41` | **Chapter 1:** Modules, Comments & `pip` | Built-in vs. external modules (`pyjokes`, `pyttsx3`), REPL, single/multi-line comments |
-| `00:25:33` | **Chapter 1 – Practice Set** | Module installation & OS directory listing exercises |
-| `00:34:55` | **Chapter 2:** Variables & Data Types | `int`, `float`, `str`, `bool`, `None`, variable naming rules, operators, `type()`, `input()` |
-| `01:06:47` | **Chapter 2 – Practice Set** | Arithmetic, remainder, comparison, average & square problems |
-| `01:15:57` | **Chapter 3:** Strings | Immutability, indexing, slicing (`[start:end:step]`), string methods, escape sequences, f-strings |
-| `01:40:20` | **Chapter 3 – Practice Set** | String formatting, double-space detection & replacement |
-| `01:50:53` | **Chapter 4:** Lists & Tuples | Mutable lists vs. immutable tuples, `.append()`, `.sort()`, `.pop()`, `.count()`, `.index()` |
-| `02:15:29` | **Chapter 4 – Practice Set** | Storing user lists, sorting marks & tuple immutability checks |
-| `02:25:56` | **Chapter 5:** Dictionary & Sets | Key-value pairs, `.get()`, `.items()`, `.update()`, unique sets, `.union()`, `.intersection()` |
-| `02:53:56` | **Chapter 5 – Practice Set** | Lookup dictionaries, unique number sets & type behavior |
-| `03:09:41` | **Chapter 6:** Conditional Expressions | `if`, `elif`, `else`, indentation rules, logical (`and`, `or`, `not`) & `in` operators |
-| `03:31:23` | **Chapter 6 – Practice Set** | Grade calculators, spam detectors & username validation |
-| `03:58:17` | **Chapter 7:** Loops in Python | `while` loops, `for` loops, `range()`, `break`, `continue`, `pass`, `for-else` |
-| `04:23:13` | **Chapter 7 – Practice Set** | Multiplication tables, prime checks, factorials & star patterns |
-| `04:50:53` | **Chapter 8:** Functions & Recursion | `def`, parameters, default arguments, `return`, recursive base cases |
-| `05:17:16` | **Chapter 8 – Practice Set** | Temperature conversion, recursive sums & pattern functions |
-| `05:34:55` | **Project 1:** Snake, Water, Gun | CLI game using Python's `random` module and conditionals |
-| `05:54:50` | **Chapter 9:** File I/O | File modes (`r`, `w`, `a`, `+`, `rb`, `wb`), `.read()`, `.readline()`, `with` context manager |
-| `06:14:04` | **Chapter 9 – Practice Set** | High-score trackers, log mining & file renaming scripts |
-| `06:42:22` | **Chapter 10:** Object-Oriented Programming | Classes, objects, class vs. instance attributes, `self`, `@staticmethod`, `__init__()` |
-| `07:07:11` | **Chapter 10 – Practice Set** | Programmer registry, calculator class & train booking system |
-| `07:23:17` | **Chapter 11:** Inheritance & Advanced OOP | Single/Multiple/Multilevel inheritance, `super()`, `@classmethod`, `@property`, operator overloading |
-| `—` | **Project 2:** The Perfect Guess | Number guessing game with high/low hints and attempt counter |
-| `—` | **Chapter 12:** Advanced Python 1 | Walrus operator (`:=`), type hints, `match-case`, `try-except-else-finally`, `enumerate()`, list comprehensions |
-| `—` | **Chapter 13:** Advanced Python 2 | Virtual environments (`venv`), `pip freeze`, `lambda`, `.join()`, `map()`, `filter()`, `reduce()` |
-| `—` | **Mega Projects 1 & 2** | **Jarvis AI Voice Assistant** & **Auto-Reply AI Chatbot** |
+    /* Project Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
 
----
+    .project-card {
+      background: #1c2128;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
 
-## 🚀 Projects Overview
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--blue);
+    }
 
-### 1. Snake, Water, Gun Game (Mini Project 1)
+    .project-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: var(--purple);
+    }
 
-* **Concepts:** `random.choice()`, dictionaries for input mapping, conditional branching.
-* **Summary:** Classic Rock-Paper-Scissors variant played in the terminal against the computer.
+    .project-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
 
-### 2. The Perfect Guess (Mini Project 2)
+    /* Setup Pre Block */
+    pre {
+      background: #010409;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      color: #c9d1d9;
+    }
 
-* **Concepts:** `random.randint()`, `while` loops, state tracking.
-* **Summary:** Generates a secret number between `1` and `100` and guides the player with `"Higher number please"` or `"Lower number please"` until guessed.
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+    }
 
-### 3. Jarvis AI Voice Assistant (Mega Project 1)
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
 
-* **Tech Stack:** `speech_recognition`, `pyttsx3` / `gTTS`, `webbrowser`, OpenAI API.
-* **Summary:** Wake-word voice assistant capable of opening websites, playing music, fetching news, and answering general queries via AI.
+    a:hover {
+      text-decoration: underline;
+    }
 
-### 4. Auto-Reply AI Chatbot (Mega Project 2)
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
 
-* **Tech Stack:** `pyautogui`, `pyperclip`, OpenAI API.
-* **Summary:** Automates screen selection and clipboard reading to analyze incoming chat messages and paste context-aware AI replies automatically.
+    <!-- HERO HEADER -->
+    <header>
+      <h1>🐍 My Python Learning Repository</h1>
+      <p>
+        Documenting my hands-on coding journey, practice sets, handwritten notes, and real-world AI projects while learning from <strong>CodeWithHarry's Complete Python Course</strong>.
+      </p>
+      <div class="badges">
+        <span class="pill">🎯 Status: Actively Learning</span>
+        <span class="pill">💻 Python 3.12+</span>
+        <span class="pill">📘 13 Chapters + 13 Practice Sets</span>
+        <span class="pill">🤖 4 Real-World Projects</span>
+      </div>
+    </header>
 
----
+    <!-- LEARNING PROGRESS -->
+    <section>
+      <h2>📊 Course Progress Tracker</h2>
+      <p>Tracking my completion across all 10 hours and 53 minutes of the course:</p>
+      <div class="progress-wrap">
+        <div class="progress-fill"></div>
+      </div>
+      <div class="progress-label">
+        <span>Chapters 0 – 5 Completed</span>
+        <span>35% Complete 🚀</span>
+      </div>
+    </section>
 
-## 📂 Folder Structure
+    <!-- CHAPTER SYLLABUS TABLE -->
+    <section>
+      <h2>📚 Chapter-Wise Notes &amp; Timestamps</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Chapter &amp; Topic</th>
+            <th>Key Concepts Learned</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>00:02:05</code></td>
+            <td><strong>Ch 0:</strong> Setup &amp; Basics</td>
+            <td>Python installation, PATH config, VS Code setup</td>
+            <td><span class="badge-done">Completed ✅</span></td>
+          </tr>
+          <tr>
+            <td><code>00:09:41</code></td>
+            <td><strong>Ch 1:</strong> Modules &amp; pip</td>
+            <td><code>pip</code>, REPL, comments, <code>pyjokes</code>, <code>pyttsx3</code></td>
+            <td><span class="badge-done">Completed ✅</span></td>
+          </tr>
+          <tr>
+            <td><code>00:34:55</code></td>
+            <td><strong>Ch 2:</strong> Variables &amp; Data Types</td>
+            <td><code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, operators, <code>input()</code></td>
+            <td><span class="badge-done">Completed ✅</span></td>
+          </tr>
+          <tr>
+            <td><code>01:15:57</code></td>
+            <td><strong>Ch 3:</strong> Strings</td>
+            <td>Slicing <code>[start:end:step]</code>, string methods, f-strings</td>
+            <td><span class="badge-done">Completed ✅</span></td>
+          </tr>
+          <tr>
+            <td><code>01:50:53</code></td>
+            <td><strong>Ch 4:</strong> Lists &amp; Tuples</td>
+            <td>Mutable lists vs. immutable tuples, sorting &amp; indexing</td>
+            <td><span class="badge-done">Completed ✅</span></td>
+          </tr>
+          <tr>
+            <td><code>02:25:56</code></td>
+            <td><strong>Ch 5:</strong> Dictionary &amp; Sets</td>
+            <td>Key-value pairs, <code>.get()</code>, unique sets, union &amp; intersection</td>
+            <td><span class="badge-done">Completed ✅</span></td>
+          </tr>
+          <tr>
+            <td><code>03:09:41</code></td>
+            <td><strong>Ch 6:</strong> Conditionals</td>
+            <td><code>if</code>, <code>elif</code>, <code>else</code>, logical &amp; membership operators</td>
+            <td><span class="badge-pending">Up Next ⏳</span></td>
+          </tr>
+          <tr>
+            <td><code>03:58:17</code></td>
+            <td><strong>Ch 7:</strong> Loops</td>
+            <td><code>while</code>, <code>for</code>, <code>range()</code>, <code>break</code>, <code>continue</code>, <code>pass</code></td>
+            <td><span class="badge-pending">Pending 📌</span></td>
+          </tr>
+          <tr>
+            <td><code>04:50:53</code></td>
+            <td><strong>Ch 8:</strong> Functions &amp; Recursion</td>
+            <td><code>def</code>, default args, <code>return</code>, recursive base cases</td>
+            <td><span class="badge-pending">Pending 📌</span></td>
+          </tr>
+          <tr>
+            <td><code>05:54:50</code></td>
+            <td><strong>Ch 9:</strong> File I/O</td>
+            <td>Reading/writing files with <code>with open()</code></td>
+            <td><span class="badge-pending">Pending 📌</span></td>
+          </tr>
+          <tr>
+            <td><code>06:42:22</code></td>
+            <td><strong>Ch 10 &amp; 11:</strong> OOP &amp; Inheritance</td>
+            <td>Classes, objects, <code>__init__</code>, <code>super()</code>, dunder methods</td>
+            <td><span class="badge-pending">Pending 📌</span></td>
+          </tr>
+          <tr>
+            <td><code>08:00:00+</code></td>
+            <td><strong>Ch 12 &amp; 13:</strong> Advanced Python</td>
+            <td>Walrus <code>:=</code>, <code>try-except</code>, list comprehensions, <code>venv</code>, <code>lambda</code></td>
+            <td><span class="badge-pending">Pending 📌</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-```text
-├── Chapter 01 - Modules, Comments & pip/
-├── Chapter 02 - Variables & Data Types/
-├── Chapter 03 - Strings/
-├── Chapter 04 - Lists & Tuples/
-├── Chapter 05 - Dictionary & Sets/
-├── Chapter 06 - Conditional Expressions/
-├── Chapter 07 - Loops in Python/
-├── Chapter 08 - Functions & Recursion/
-├── Project 01 - Snake Water Gun/
-├── Chapter 09 - File IO/
-├── Chapter 10 - Object Oriented Programming/
-├── Chapter 11 - Inheritance & More on OOPs/
-├── Project 02 - The Perfect Guess/
-├── Chapter 12 - Advanced Python 1/
-├── Chapter 13 - Advanced Python 2/
-├── Mega Project 01 - Jarvis/
-├── Mega Project 02 - Auto-Reply AI Bot/
-└── README.md
+    <!-- PROJECTS SHOWCASE -->
+    <section>
+      <h2>🛠️ Projects Built in This Course</h2>
+      <div class="grid">
+        <div class="project-card">
+          <h3>🎮 1. Snake, Water, Gun</h3>
+          <p>CLI game built at <code>05:34:55</code> using Python's <code>random</code> module and conditional logic.</p>
+        </div>
+        <div class="project-card">
+          <h3>🎯 2. The Perfect Guess</h3>
+          <p>Number guessing game using <code>while</code> loops, <code>randint()</code>, and attempt tracking.</p>
+        </div>
+        <div class="project-card">
+          <h3>🤖 3. Jarvis AI Assistant</h3>
+          <p>Voice-activated assistant using <code>SpeechRecognition</code>, <code>pyttsx3</code>, and OpenAI API.</p>
+        </div>
+        <div class="project-card">
+          <h3>💬 4. Auto-Reply AI Bot</h3>
+          <p>Screen automation bot using <code>pyautogui</code>, <code>pyperclip</code>, and AI chat responses.</p>
+        </div>
+      </div>
+    </section>
 
-```
+    <!-- HOW TO RUN -->
+    <section>
+      <h2>⚡ Quick Start &amp; Environment Setup</h2>
+      <pre><code># 1. Clone my repository
+git clone https://github.com/your-username/python-learning-journey.git
 
----
-
-## ▶️ How to Run
-
-1. **Create and activate a virtual environment (recommended for Mega Projects):**
-```bash
+# 2. Create &amp; activate a virtual environment
 python -m venv venv
-# Windows:
-venv\Scripts\activate
-# macOS/Linux:
-source venv/bin/activate
+venv\Scripts\activate   # Windows
 
-```
+# 3. Install packages used in chapters &amp; AI projects
+pip install pyjokes pyttsx3 SpeechRecognition pyautogui pyperclip openai</code></pre>
+    </section>
 
+    <!-- FOOTER -->
+    <footer>
+      <p>
+        🎓 Student Learning Log • Reference Course:
+        <a href="https://youtu.be/UrsmFxEIp5k" target="_blank">CodeWithHarry Python Full Course</a> |
+        <a href="https://github.com/CodeWithHarry/The-Ultimate-Python-Course" target="_blank">Official GitHub Notes</a>
+      </p>
+    </footer>
 
-2. **Install required packages (for external module chapters & projects):**
-```bash
-pip install pyjokes pyttsx3 SpeechRecognition pyaudio pyautogui pyperclip openai
-
-```
-
-
-3. **Run any Python script:**
-```bash
-python filename.py
-
-```
-
-
-
-```
-
-<ElicitationsGroup message="Customize or expand your repository documentation:">
-  <Elicitation label="Create a requirements.txt file for all course packages" query="Generate a complete requirements.txt file listing all pip packages used across every chapter and mega-project in CodeWithHarry's Python course."/>
-  <Elicitation label="Write individual READMEs for Jarvis and Auto-Reply Bot" query="Write detailed setup and API configuration README instructions specifically for Mega Project 1 (Jarvis AI Voice Assistant) and Mega Project 2 (Auto-Reply AI Chatbot)."/>
-</ElicitationsGroup>
-
-```
+  </div>
+</body>
+</html>
