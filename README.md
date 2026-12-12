@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>🐍 My Python Learning Journey | CodeWithHarry</title>
   <style>
-    /* Root Theme Color Variables */
     :root {
       --bg: #0d1117;
       --card: #161b22;
@@ -18,7 +17,6 @@
       --purple: #bc8cff;
     }
 
-    /* Global Box-Sizing and Reset */
     * {
       box-sizing: border-box;
       margin: 0;
@@ -211,12 +209,6 @@
       overflow-x: auto;
       font-size: 0.88rem;
       color: #c9d1d9;
-    }
-
-    pre code {
-      background: transparent;
-      color: inherit;
-      padding: 0;
     }
 
     a {
